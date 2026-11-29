@@ -168,13 +168,10 @@ public class Noviembre16 {
             case "barcelana":
                      break;
             default:
-                    System.out.println("La opcion introducida no es correcta")
+                    System.out.println("La opcion introducida no es correcta");
                     break;
             
         }
-        
-        
-
 
     }
 }
